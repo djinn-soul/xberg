@@ -304,7 +304,7 @@ ndarray = { version = "0.17", optional = true }
 num_cpus = { workspace = true }
 once_cell = { workspace = true }
 opentelemetry = { version = "0.31", features = ["trace"], optional = true }
-opentelemetry_sdk = { version = "0.31", features = ["rt-tokio"], optional = true }
+opentelemetry_sdk = { version = "0.32", features = ["rt-tokio"], optional = true }
 org = { version = "0.3", optional = true }
 ort = { version = "2.0.0-rc.12", default-features = false, features = [
     "std",
