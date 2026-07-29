@@ -54,7 +54,7 @@ getrandom = { version = "0.4.2", features = ["wasm_js"] }
 hex = "0.4.3"
 html-to-markdown-rs = { version = "3.1.0", default-features = false }
 image = { version = "0.25.10", default-features = false }
-itertools = "0.14"
+itertools = "0.15"
 js-sys = "0.3"
 kreuzberg = { path = "./crates/kreuzberg", version = "4.7.4", default-features = false }
 kreuzberg-ffi = { path = "./crates/kreuzberg-ffi", version = "4.7.4" }
